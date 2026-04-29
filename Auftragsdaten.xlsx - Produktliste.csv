@@ -1,0 +1,6 @@
+Produkt-ID,Bezeichnung,Chargengröße,Stückzahl Min,Stückzahl Max,Marge,Strafkosten,Lieferfrist Min (Tage),Lieferfrist Max (Tage)
+A1,Lastenfahrrad,150,300,600,80%,5%,14,28
+A2,E-Scooter,200,200,1000,80%,5%,14,28
+A3,Solarmodul,200,200,1000,80%,5%,14,28
+A4,Ladebox,500,500,2500,80%,5%,14,28
+A5,Maschinengehäuse,150,150,750,80%,5%,14,28

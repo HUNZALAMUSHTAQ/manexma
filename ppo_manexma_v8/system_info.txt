@@ -1,0 +1,8 @@
+- OS: Windows-10-10.0.19045-SP0 10.0.19045
+- Python: 3.11.6
+- Stable-Baselines3: 2.2.1
+- PyTorch: 2.11.0+cpu
+- GPU Enabled: False
+- Numpy: 1.26.4
+- Cloudpickle: 3.1.2
+- Gymnasium: 0.29.1

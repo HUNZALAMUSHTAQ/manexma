@@ -1,0 +1,103 @@
+{
+    "policy_class": {
+        ":type:": "<class 'abc.ABCMeta'>",
+        ":serialized:": "gAWVRgAAAAAAAACMJHNiM19jb250cmliLmNvbW1vbi5tYXNrYWJsZS5wb2xpY2llc5SMGU1hc2thYmxlQWN0b3JDcml0aWNQb2xpY3mUk5Qu",
+        "__module__": "sb3_contrib.common.maskable.policies",
+        "__doc__": "\n    Policy class for actor-critic algorithms (has both policy and value prediction).\n    Used by A2C, PPO and the likes.\n\n    :param observation_space: Observation space\n    :param action_space: Action space\n    :param lr_schedule: Learning rate schedule (could be constant)\n    :param net_arch: The specification of the policy and value networks.\n    :param activation_fn: Activation function\n    :param ortho_init: Whether to use or not orthogonal initialization\n    :param features_extractor_class: Features extractor to use.\n    :param features_extractor_kwargs: Keyword arguments\n        to pass to the features extractor.\n    :param share_features_extractor: If True, the features extractor is shared between the policy and value networks.\n    :param normalize_images: Whether to normalize images or not,\n         dividing by 255.0 (True by default)\n    :param optimizer_class: The optimizer to use,\n        ``th.optim.Adam`` by default\n    :param optimizer_kwargs: Additional keyword arguments,\n        excluding the learning rate, to pass to the optimizer\n    ",
+        "__init__": "<function MaskableActorCriticPolicy.__init__ at 0x000001AEEB8DF560>",
+        "forward": "<function MaskableActorCriticPolicy.forward at 0x000001AEEB8FC900>",
+        "extract_features": "<function MaskableActorCriticPolicy.extract_features at 0x000001AEEB8FC9A0>",
+        "_get_constructor_parameters": "<function MaskableActorCriticPolicy._get_constructor_parameters at 0x000001AEEB8FCA40>",
+        "_build_mlp_extractor": "<function MaskableActorCriticPolicy._build_mlp_extractor at 0x000001AEEB8FCAE0>",
+        "_build": "<function MaskableActorCriticPolicy._build at 0x000001AEEB8FCB80>",
+        "_get_action_dist_from_latent": "<function MaskableActorCriticPolicy._get_action_dist_from_latent at 0x000001AEEB8FCC20>",
+        "_predict": "<function MaskableActorCriticPolicy._predict at 0x000001AEEB8FCCC0>",
+        "predict": "<function MaskableActorCriticPolicy.predict at 0x000001AEEB8FCD60>",
+        "evaluate_actions": "<function MaskableActorCriticPolicy.evaluate_actions at 0x000001AEEB8FCE00>",
+        "get_distribution": "<function MaskableActorCriticPolicy.get_distribution at 0x000001AEEB8FCEA0>",
+        "predict_values": "<function MaskableActorCriticPolicy.predict_values at 0x000001AEEB8FCF40>",
+        "__abstractmethods__": "frozenset()",
+        "_abc_impl": "<_abc._abc_data object at 0x000001AEEB8F13C0>"
+    },
+    "verbose": 1,
+    "policy_kwargs": {},
+    "num_timesteps": 1508270,
+    "_total_timesteps": 21483694,
+    "_num_timesteps_at_start": 1483694,
+    "seed": null,
+    "action_noise": null,
+    "start_time": 1777268183257476500,
+    "learning_rate": 0.0001,
+    "tensorboard_log": null,
+    "_last_obs": {
+        ":type:": "<class 'numpy.ndarray'>",
+        ":serialized:": "gAWV5QAAAAAAAACMEm51bXB5LmNvcmUubnVtZXJpY5SMC19mcm9tYnVmZmVylJOUKJZwAAAAAAAAAAAAQD+kUcNAAACAPwAAAEAAAAAAAAAAAAAAgD8AAABAAAAAAAAAAAAAAEBAAAAAQAAAAAAAAAAAAAAAQAAAgEAAAAAAAAAAAImICD/pJhFBvLs7PzeJQUGamRk/CtcfQQAAAAAAAAAAAAAAAAAAAACUjAVudW1weZSMBWR0eXBllJOUjAJmNJSJiIeUUpQoSwOMATyUTk5OSv////9K/////0sAdJRiSwFLHIaUjAFDlHSUUpQu"
+    },
+    "_last_episode_starts": {
+        ":type:": "<class 'numpy.ndarray'>",
+        ":serialized:": "gAWVdAAAAAAAAACMEm51bXB5LmNvcmUubnVtZXJpY5SMC19mcm9tYnVmZmVylJOUKJYBAAAAAAAAAACUjAVudW1weZSMBWR0eXBllJOUjAJiMZSJiIeUUpQoSwOMAXyUTk5OSv////9K/////0sAdJRiSwGFlIwBQ5R0lFKULg=="
+    },
+    "_last_original_obs": null,
+    "_episode_num": 0,
+    "use_sde": false,
+    "sde_sample_freq": -1,
+    "_current_progress_remaining": 0.9297946619422154,
+    "_stats_window_size": 100,
+    "ep_info_buffer": {
+        ":type:": "<class 'collections.deque'>",
+        ":serialized:": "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"
+    },
+    "ep_success_buffer": {
+        ":type:": "<class 'collections.deque'>",
+        ":serialized:": "gAWVIAAAAAAAAACMC2NvbGxlY3Rpb25zlIwFZGVxdWWUk5QpS2SGlFKULg=="
+    },
+    "_n_updates": 4350,
+    "observation_space": {
+        ":type:": "<class 'gymnasium.spaces.box.Box'>",
+        ":serialized:": "gAWVlwIAAAAAAACMFGd5bW5hc2l1bS5zcGFjZXMuYm94lIwDQm94lJOUKYGUfZQojAVkdHlwZZSMBW51bXB5lIwFZHR5cGWUk5SMAmY0lImIh5RSlChLA4wBPJROTk5K/////0r/////SwB0lGKMDWJvdW5kZWRfYmVsb3eUjBJudW1weS5jb3JlLm51bWVyaWOUjAtfZnJvbWJ1ZmZlcpSTlCiWHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlGgIjAJiMZSJiIeUUpQoSwOMAXyUTk5OSv////9K/////0sAdJRiSxyFlIwBQ5R0lFKUjA1ib3VuZGVkX2Fib3ZllGgRKJYcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACUaBVLHIWUaBl0lFKUjAZfc2hhcGWUSxyFlIwDbG93lGgRKJZwAAAAAAAAAAAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP8AAID/AACA/wAAgP+UaAtLHIWUaBl0lFKUjARoaWdolGgRKJZwAAAAAAAAAAAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH8AAIB/AACAfwAAgH+UaAtLHIWUaBl0lFKUjAhsb3dfcmVwcpSMBC1pbmaUjAloaWdoX3JlcHKUjANpbmaUjApfbnBfcmFuZG9tlE51Yi4=",
+        "dtype": "float32",
+        "bounded_below": "[False False False False False False False False False False False False\n False False False False False False False False False False False False\n False False False False]",
+        "bounded_above": "[False False False False False False False False False False False False\n False False False False False False False False False False False False\n False False False False]",
+        "_shape": [
+            28
+        ],
+        "low": "[-inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf\n -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf -inf]",
+        "high": "[inf inf inf inf inf inf inf inf inf inf inf inf inf inf inf inf inf inf\n inf inf inf inf inf inf inf inf inf inf]",
+        "low_repr": "-inf",
+        "high_repr": "inf",
+        "_np_random": null
+    },
+    "action_space": {
+        ":type:": "<class 'gymnasium.spaces.multi_discrete.MultiDiscrete'>",
+        ":serialized:": "gAWVnAIAAAAAAACMH2d5bW5hc2l1bS5zcGFjZXMubXVsdGlfZGlzY3JldGWUjA1NdWx0aURpc2NyZXRllJOUKYGUfZQojARudmVjlIwSbnVtcHkuY29yZS5udW1lcmljlIwLX2Zyb21idWZmZXKUk5QoltAAAAAAAAAAAgAAAAAAAAAFAAAAAAAAAAIAAAAAAAAABQAAAAAAAAACAAAAAAAAAAUAAAAAAAAAAgAAAAAAAAAFAAAAAAAAAAIAAAAAAAAABQAAAAAAAAAEAAAAAAAAAAUAAAAAAAAABAAAAAAAAAAFAAAAAAAAAAQAAAAAAAAABQAAAAAAAAAEAAAAAAAAAAUAAAAAAAAABAAAAAAAAAAFAAAAAAAAAAQAAAAAAAAABQAAAAAAAAAEAAAAAAAAAAUAAAAAAAAABAAAAAAAAAAFAAAAAAAAAJSMBW51bXB5lIwFZHR5cGWUk5SMAmk4lImIh5RSlChLA4wBPJROTk5K/////0r/////SwB0lGJLGoWUjAFDlHSUUpSMBXN0YXJ0lGgIKJbQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACUaA9LGoWUaBN0lFKUjAZfc2hhcGWUSxqFlIwFZHR5cGWUaA+MCl9ucF9yYW5kb22UTnViLg==",
+        "nvec": "[2 5 2 5 2 5 2 5 2 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5]",
+        "start": "[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]",
+        "_shape": [
+            26
+        ],
+        "dtype": "int64",
+        "_np_random": null
+    },
+    "n_envs": 1,
+    "n_steps": 4096,
+    "gamma": 1,
+    "gae_lambda": 0.95,
+    "ent_coef": 0.01,
+    "vf_coef": 1.0,
+    "max_grad_norm": 0.5,
+    "rollout_buffer_class": null,
+    "rollout_buffer_kwargs": {},
+    "batch_size": 128,
+    "n_epochs": 10,
+    "clip_range": {
+        ":type:": "<class 'function'>",
+        ":serialized:": "gAWVoQIAAAAAAACMF2Nsb3VkcGlja2xlLmNsb3VkcGlja2xllIwOX21ha2VfZnVuY3Rpb26Uk5QoaACMDV9idWlsdGluX3R5cGWUk5SMCENvZGVUeXBllIWUUpQoSwFLAEsASwFLAUsTQwiVAZcAiQFTAJROhZQpjAFflIWUjF5DOlxIdW56YWxhXE1hbkV4bWFccHBvX21hbmV4bWFfdjEgKDIpXHZlbnZcTGliXHNpdGUtcGFja2FnZXNcc3RhYmxlX2Jhc2VsaW5lczNcY29tbW9uXHV0aWxzLnB5lIwEZnVuY5SMGWNvbnN0YW50X2ZuLjxsb2NhbHM+LmZ1bmOUS4NDCPiAANgPEogKlEMAlIwDdmFslIWUKXSUUpR9lCiMC19fcGFja2FnZV9flIwYc3RhYmxlX2Jhc2VsaW5lczMuY29tbW9ulIwIX19uYW1lX1+UjB5zdGFibGVfYmFzZWxpbmVzMy5jb21tb24udXRpbHOUjAhfX2ZpbGVfX5RoDHVOTmgAjBBfbWFrZV9lbXB0eV9jZWxslJOUKVKUhZR0lFKUaACMEl9mdW5jdGlvbl9zZXRzdGF0ZZSTlGggfZR9lChoGIwEZnVuY5SMDF9fcXVhbG5hbWVfX5SMGWNvbnN0YW50X2ZuLjxsb2NhbHM+LmZ1bmOUjA9fX2Fubm90YXRpb25zX1+UfZSMDl9fa3dkZWZhdWx0c19flE6MDF9fZGVmYXVsdHNfX5ROjApfX21vZHVsZV9flGgZjAdfX2RvY19flE6MC19fY2xvc3VyZV9flGgAjApfbWFrZV9jZWxslJOURz+5mZmZmZmahZRSlIWUjBdfY2xvdWRwaWNrbGVfc3VibW9kdWxlc5RdlIwLX19nbG9iYWxzX1+UfZR1hpSGUjAu"
+    },
+    "clip_range_vf": null,
+    "normalize_advantage": true,
+    "target_kl": null,
+    "lr_schedule": {
+        ":type:": "<class 'function'>",
+        ":serialized:": "gAWVoQIAAAAAAACMF2Nsb3VkcGlja2xlLmNsb3VkcGlja2xllIwOX21ha2VfZnVuY3Rpb26Uk5QoaACMDV9idWlsdGluX3R5cGWUk5SMCENvZGVUeXBllIWUUpQoSwFLAEsASwFLAUsTQwiVAZcAiQFTAJROhZQpjAFflIWUjF5DOlxIdW56YWxhXE1hbkV4bWFccHBvX21hbmV4bWFfdjEgKDIpXHZlbnZcTGliXHNpdGUtcGFja2FnZXNcc3RhYmxlX2Jhc2VsaW5lczNcY29tbW9uXHV0aWxzLnB5lIwEZnVuY5SMGWNvbnN0YW50X2ZuLjxsb2NhbHM+LmZ1bmOUS4NDCPiAANgPEogKlEMAlIwDdmFslIWUKXSUUpR9lCiMC19fcGFja2FnZV9flIwYc3RhYmxlX2Jhc2VsaW5lczMuY29tbW9ulIwIX19uYW1lX1+UjB5zdGFibGVfYmFzZWxpbmVzMy5jb21tb24udXRpbHOUjAhfX2ZpbGVfX5RoDHVOTmgAjBBfbWFrZV9lbXB0eV9jZWxslJOUKVKUhZR0lFKUaACMEl9mdW5jdGlvbl9zZXRzdGF0ZZSTlGggfZR9lChoGIwEZnVuY5SMDF9fcXVhbG5hbWVfX5SMGWNvbnN0YW50X2ZuLjxsb2NhbHM+LmZ1bmOUjA9fX2Fubm90YXRpb25zX1+UfZSMDl9fa3dkZWZhdWx0c19flE6MDF9fZGVmYXVsdHNfX5ROjApfX21vZHVsZV9flGgZjAdfX2RvY19flE6MC19fY2xvc3VyZV9flGgAjApfbWFrZV9jZWxslJOURz8aNuLrHEMthZRSlIWUjBdfY2xvdWRwaWNrbGVfc3VibW9kdWxlc5RdlIwLX19nbG9iYWxzX1+UfZR1hpSGUjAu"
+    }
+}
